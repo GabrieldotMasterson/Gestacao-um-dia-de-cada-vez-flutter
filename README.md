@@ -17,10 +17,13 @@ O **Gestação: Um Dia de Cada Vez** é uma solução móvel desenhada para prop
 
 ## 📸 Demonstração Visual da Aplicação
 
-| Interface do App Mobile em Execução (Aba Conta & Desenvolvimento Fetal) |
-|:---:|
-| <img src="assets/screenshots/preview.png" alt="Aba Conta - Gestação" width="380"/> |
-| *Captura do dispositivo demonstrando a semana 22, contagem regressiva para o parto, métricas fetais (tamanho, audição e movimento) e navegação inferior por abas.* |
+| Onboarding | Login | Cadastro | Mensagem do Dia |
+|:---:|:---:|:---:|:---:|
+| <img src="assets/screenshots/onboarding.png" alt="Onboarding - Gestação" width="220"/> | <img src="assets/screenshots/login.png" alt="Login - Gestação" width="220"/> | <img src="assets/screenshots/signup.png" alt="Cadastro - Gestação" width="220"/> | <img src="assets/screenshots/daily_message.png" alt="Mensagem do Dia - Gestação" width="220"/> |
+
+| Lembretes | Conta & Desenvolvimento Fetal | Área Premium |
+|:---:|:---:|:---:|
+| <img src="assets/screenshots/reminders.png" alt="Lembretes - Gestação" width="220"/> | <img src="assets/screenshots/account.png" alt="Conta e Desenvolvimento Fetal - Gestação" width="220"/> | <img src="assets/screenshots/premium.png" alt="Área Premium - Gestação" width="220"/> |
 
 ---
 
